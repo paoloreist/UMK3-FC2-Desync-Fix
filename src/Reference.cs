@@ -1,0 +1,1 @@
+internal static class Reference { public const string Launcher="a3ea75c7de913deaffe6845b8110acc9b8453b314f90d3cde9c162dd677e8d3a"; public const string Electron="f6be6866a0d426c8e5a32cc8a57f22b3684968ad0d2f603c227d212ac6e8777c";  public const string App="bb7c545c019fb16956e4c4de6553fdf69d145d1d142f4778d518a09751350a32"; }

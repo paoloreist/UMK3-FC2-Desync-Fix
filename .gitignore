@@ -1,0 +1,17 @@
+/build/
+__pycache__/
+*.pyc
+*.exe
+*.dll
+*.zip
+*.bin
+!src/scoped_delta.bin
+*.resource
+*.rom
+*.gen
+*.smd
+*.log
+*.ini
+*.p12
+*.pem
+.env*
